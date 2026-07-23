@@ -6,8 +6,32 @@ import { BottomNav } from "@/components/layout/BottomNav";
 import { SearchOverlay } from "@/components/layout/SearchOverlay";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://filmshelf-six.vercel.app"),
   title: "FilmShelf",
-  description: "Track your movies and shows",
+  description:
+    "Track the movies and shows you watch. Discover trending titles, build watchlists, mark what you have seen, and search across films and TV powered by TMDB.",
+  keywords: [
+    "movie tracker",
+    "tv tracker",
+    "watchlist",
+    "films",
+    "shows",
+    "TMDB"
+  ],
+  openGraph: {
+    title: "FilmShelf",
+    description:
+      "Track the movies and shows you watch. Discover trending titles, build watchlists, and search across films and TV.",
+    type: "website",
+    url: "https://filmshelf-six.vercel.app",
+    siteName: "FilmShelf"
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "FilmShelf",
+    description:
+      "Track the movies and shows you watch. Discover trending titles, build watchlists, and search across films and TV."
+  }
 };
 
 export default function RootLayout({
